@@ -1,0 +1,24 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Archives & Large Raw Assets
+*.zip
+Autonomous_electric_bus_in_city_9e8365f2_2K.png
+frontend/public/frames/
+
+# Logs & Environment Files
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE & OS Files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
